@@ -1,2 +1,4 @@
 project.manifest = manifest.xml
+# SDK 9.x -O1 folds `Rez.Fonts has :digits` without pruning the dead branch, crashing 240/280 builds
+project.optimization = 2
 base.sourcePath = source/**.mc

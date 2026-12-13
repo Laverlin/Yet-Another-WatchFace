@@ -222,7 +222,7 @@ class YetAnotherWatchFaceView extends Ui.WatchFace
 		}
 		
 		dc.setColor(Setting.GetTimeColor(), Gfx.COLOR_TRANSPARENT);
-		var line = Ui.loadResource(Rez.JsonData.l_line);
+		var line = Ui.loadResource(Rez.JsonData.l_line) as Lang.Dictionary;
         dc.drawLine(line["x"][0], line["y"][0], line["x"][1], line["y"][1]);
         
         if (Setting.GetIsTest())

@@ -4,3 +4,4 @@ developer_key
 /resources/settings/secret.xml
 DstGenerator/build
 DstGenerator/node_modules
+.pi/

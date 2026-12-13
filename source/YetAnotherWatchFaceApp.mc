@@ -104,7 +104,7 @@ class YetAnotherWatchFaceApp extends App.AppBase {
     {
  	 	// load actual currency symbols and save it in object store
 		//
-		var symbols = Ui.loadResource(Rez.JsonData.currencySymbols);
+		var symbols = Ui.loadResource(Rez.JsonData.currencySymbols) as Lang.Dictionary;
 		
 		// need to erase current exchange rate, since it not actual anymore
 		//
